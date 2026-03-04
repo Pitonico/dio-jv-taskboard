@@ -1,0 +1,6 @@
+databaseChangeLog:
+  - includeAll:
+      path: db/changelog/migrations
+      relativeToChangelogFile: false
+      errorIfMissingOrEmpty: true
+      sortOrder: alphabetical
